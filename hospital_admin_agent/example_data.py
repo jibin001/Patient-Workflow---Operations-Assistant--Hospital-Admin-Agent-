@@ -18,9 +18,10 @@ print("Inserting sample patients...")
 upsert_patient("P001", "Alice", "Fever")
 upsert_patient("P002", "Bob", "Surgery Required")
 
-print("Inserting sample OTs...")
-schedule_ot("OT1", "busy")
-schedule_ot("OT2", "available")
+print("Scheduling some OTs...")
+schedule_ot("OT1", "P001", "Appendix surgery scheduled")
+schedule_ot("OT2", "P002", "Knee replacement scheduled")
+
 
 print("Inserting sample tasks...")
 create_task("checkup", "pending", "P001", "General checkup")
